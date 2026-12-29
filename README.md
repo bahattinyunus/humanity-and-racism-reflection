@@ -4,9 +4,6 @@
 
 # 🪢 Kördüğüm-Değil-Gördüğüm
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **"Aşk gelicek cümle eksikler biter."** — *Yunus Emre*  
 > **"Karanlık karanlığı kovamaz; bunu sadece ışık yapabilir. Nefret nefreti kovamaz; bunu sadece sevgi yapabilir."** — *Dr. Martin Luther King Jr.*  
 > **"Gözün gördüğüne gönül katılmazsa, bakış sadece bir kördüğümdür."** — *Mevlana Celaleddin-i Rumi*  
